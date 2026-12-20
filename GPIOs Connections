@@ -1,0 +1,17 @@
+Complete GPIO connection table
+Current code configuration
+Component	Component pin	ESP32-C3 connection
+SHT30-VCC-3.3V
+SHT30-GND-GND
+SHT30-SDA-GPIO 4
+SHT30-SCL-GPIO 5
+HC-SR501-VCC-5V / VIN
+HC-SR501-GND-GND
+HC-SR501-OUT-GPIO 6
+Red LED	Anode (+)	GPIO 7 through 220Ω
+Red LED	Cathode (−)	GND
+Green LED	Anode (+)	GPIO 8 through 220Ω
+Green LED	Cathode (−)	GND
+3.3V active buzzer	Positive (+)	GPIO 3*
+3.3V active buzzer	Negative (−)	GND
+Direct buzzer connection only if its current consumption is within the ESP32 GPIO's safe output capability. Confirm the current rating first.
